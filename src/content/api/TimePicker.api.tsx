@@ -43,12 +43,6 @@ export const timePickerApi: ApiSpec = {
       description: 'Show seconds control.',
     },
     {
-      name: 'secondStep',
-      type: 'number',
-      default: '1',
-      description: 'Seconds options step (requires showSeconds).',
-    },
-    {
       name: 'placeholder',
       type: 'string',
       default: '"Select time"',

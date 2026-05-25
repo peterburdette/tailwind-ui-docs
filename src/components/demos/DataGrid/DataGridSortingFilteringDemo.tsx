@@ -1,6 +1,6 @@
 'use client';
 import * as React from 'react';
-import { DataGrid } from 'twine-ui';
+import { DataGrid, type Column } from 'twine-ui';
 
 const rows = [
   { id: 1, product: 'Apple', category: 'Food', price: 1.25, stock: 120 },
@@ -13,13 +13,13 @@ const rows = [
   { id: 8, product: 'Screwdriver', category: 'Tools', price: 5.25, stock: 70 },
 ];
 
-const columns = [
+const columns: Column[] = [
   { field: 'product', headerName: 'Product', width: 200, sortable: true },
   { field: 'category', headerName: 'Category', width: 140, sortable: true },
   {
     field: 'price',
     headerName: 'Price',
-    type: 'number',
+    type: 'number' as const,
     width: 120,
     align: 'right' as const,
     sortable: true,
@@ -27,7 +27,7 @@ const columns = [
   {
     field: 'stock',
     headerName: 'Stock',
-    type: 'number',
+    type: 'number' as const,
     width: 120,
     align: 'right' as const,
     sortable: true,

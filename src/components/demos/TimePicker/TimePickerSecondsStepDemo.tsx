@@ -13,7 +13,6 @@ export const TimePickerSecondsStepDemo: React.FC = () => {
         timeFormat="24"
         showSeconds
         minuteStep={5}
-        secondStep={15}
         displayFormat="HH:mm:ss"
         placeholder="HH:mm:ss"
       />

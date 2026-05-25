@@ -9,7 +9,10 @@ import { useClipboard } from '@/hooks/useClipboard';
 import { useAutoHeight } from '@/hooks/useAutoHeight';
 
 // Lazy-load CodeBlock to keep the initial docs bundle lean
-const CodeBlock = dynamic(() => import('./CodeBlock'), { ssr: false });
+const CodeBlock = dynamic(
+  () => import('@/components/docs/CodeBlock'),
+  { ssr: false }
+);
 
 export type ComponentPreviewProps = {
   id?: string;

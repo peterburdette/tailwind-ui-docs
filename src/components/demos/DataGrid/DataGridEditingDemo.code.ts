@@ -1,6 +1,6 @@
 export const DataGridEditingDemoCode = `'use client';
 import * as React from 'react';
-import { DataGrid } from 'twine-ui';
+import { DataGrid, type Column } from 'twine-ui';
 
 const initial = [
   { id: 1, first: 'Ada', last: 'Lovelace', age: 36 },
@@ -8,13 +8,13 @@ const initial = [
   { id: 3, first: 'Grace', last: 'Hopper', age: 85 },
 ];
 
-const columns = [
+const columns: Column[] = [
   { field: 'first', headerName: 'First Name', width: 180, editable: true },
   { field: 'last', headerName: 'Last Name', width: 180, editable: true },
   {
     field: 'age',
     headerName: 'Age',
-    type: 'number',
+    type: 'number' as const,
     width: 120,
     align: 'right' as const,
     editable: true,

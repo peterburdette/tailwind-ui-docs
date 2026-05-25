@@ -3,8 +3,10 @@
 import * as React from 'react';
 import { DatePicker } from 'twine-ui';
 
+type DateRange = { start?: Date; end?: Date };
+
 export function DatePickerMinMaxDisabledDemo() {
-  const [value, setValue] = React.useState<Date | undefined>(undefined);
+  const [value, setValue] = React.useState<DateRange>({});
 
   // Current month boundaries
   const today = new Date();

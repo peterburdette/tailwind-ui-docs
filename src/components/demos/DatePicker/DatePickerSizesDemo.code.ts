@@ -3,6 +3,8 @@ export const DatePickerSizesDemoCode = `'use client';
 import * as React from 'react';
 import { DatePicker } from 'twine-ui';
 
+type DateRange = { start?: Date; end?: Date };
+
 const sizes = ['xs', 'sm', 'md', 'lg', 'xl'] as const;
 const SIZE_LABELS: Record<(typeof sizes)[number], string> = {
   xs: 'Extra Small',
@@ -13,9 +15,7 @@ const SIZE_LABELS: Record<(typeof sizes)[number], string> = {
 };
 
 export const DatePickerSizesDemo = () => {
-  const [values, setValues] = React.useState<Record<string, Date | undefined>>(
-    {}
-  );
+  const [values, setValues] = React.useState<Record<string, DateRange>>({});
 
   return (
     <div className="grid gap-3 sm:max-w-lg">

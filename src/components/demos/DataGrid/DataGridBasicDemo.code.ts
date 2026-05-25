@@ -1,6 +1,6 @@
 export const DataGridBasicDemoCode = `'use client';
 import * as React from 'react';
-import { DataGrid, Checkbox } from 'twine-ui';
+import { DataGrid, Checkbox, type Column } from 'twine-ui';
 
 const rows = [
   { id: 1, name: 'Alice Johnson', role: 'Engineer', age: 31, active: true },
@@ -10,7 +10,7 @@ const rows = [
   { id: 5, name: 'Emma Davis', role: 'Support', age: 29, active: false },
 ];
 
-const columns = [
+const columns: Column[] = [
   { field: 'name', headerName: 'Name of Person', width: 200 },
   { field: 'role', headerName: 'Role', width: 160 },
   {

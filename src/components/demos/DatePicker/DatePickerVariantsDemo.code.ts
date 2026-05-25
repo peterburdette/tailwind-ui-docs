@@ -23,10 +23,10 @@ const VARIANT_LABELS: Record<(typeof variants)[number], string> = {
   inset: 'Event Date (Inset)',
 };
 
+type DateRange = { start?: Date; end?: Date };
+
 export function DatePickerVariantsDemo() {
-  const [values, setValues] = React.useState<Record<string, Date | undefined>>(
-    {}
-  );
+  const [values, setValues] = React.useState<Record<string, DateRange>>({});
 
   return (
     <div className="grid grid-cols-1 gap-6 max-w-md">

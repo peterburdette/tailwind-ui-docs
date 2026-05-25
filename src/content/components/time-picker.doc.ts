@@ -51,7 +51,7 @@ export const doc: DocPage = {
           id: 'seconds-step',
           title: 'Seconds & Steps',
           description:
-            'Enable seconds and set minute/second steps for precise input.',
+            'Enable seconds and set minute step for precise input.',
           component: TimePickerSecondsStepDemo,
           code: TimePickerSecondsStepDemoCode,
         },
